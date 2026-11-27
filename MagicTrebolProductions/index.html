@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magic Trebol Productions · 50 años creando momentos imposibles</title>
+<meta name="description" content="Espectáculos de magia para empresas, teatros, ayuntamientos y celebraciones privadas. 50 años de magia en escena. Pide presupuesto.">
+<meta property="og:title" content="Magic Trebol Productions">
+<meta property="og:description" content="50 años creando momentos imposibles.">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--bg2:#111;--surf:#1A1A1A;--mute:#A3A3A3;--fg:#fff;--red:#D90429;--gold:#C7A76C;--line:#ffffff1f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(#0A0A0Add,#0A0A0Add), url("img/LOGOCABECERA1.jpg") center/65% no-repeat;
+  pointer-events:none;
+}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(2rem,5vw,3.4rem)}h3{font-size:1.5rem}p{margin:0}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;font-weight:600;margin-bottom:14px}
+.lead{color:var(--mute);max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 26px;border-radius:2px;border:1px solid var(--line);background:transparent;color:#fff;font:600 .95rem Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,border-color .25s}
+.btn:hover{border-color:#fff}.btn.red{background:var(--red);border-color:var(--red)}.btn.red:hover{background:#b80322}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{position:fixed;inset:0 0 auto 0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.on{background:#0A0A0Af2;border-color:var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:700;text-decoration:none;letter-spacing:.04em;display:flex;align-items:center;gap:10px}.logo b{color:var(--red)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;font-size:.88rem;color:#ddd}nav a:hover{color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;min-width:48px;min-height:48px;cursor:pointer}
+@media(max-width:900px){.burger{display:block}nav ul{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:#0A0A0A;padding:20px;gap:18px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}nav a{font-size:1.05rem}}
+.hero{min-height:100svh;display:flex;align-items:center;border:0;position:relative;overflow:hidden;padding-top:120px;background:radial-gradient(ellipse 60% 55% at 70% 20%,#D9042926,transparent 70%),radial-gradient(ellipse 40% 40% at 20% 90%,#C7A76C1f,transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff06 0 2px,transparent 2px 46px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:6px 14px;font-size:.72rem;letter-spacing:.22em;font-weight:600;margin-bottom:26px}
+.hero h1{font-size:clamp(2.8rem,9vw,6.4rem);max-width:13ch}
+.hero p{color:#cfcfcf;max-width:56ch;margin:24px 0 34px;font-size:1.1rem}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.fade{animation:in .7s both}@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.grid3{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:44px}
+.card{background:var(--surf);border:1px solid var(--line);transition:border-color .3s,transform .3s;display:flex;flex-direction:column;overflow:hidden}
+.card:hover{border-color:#ffffff55;transform:translateY(-3px)}
+.ph{aspect-ratio:4/3;position:relative;display:flex;align-items:flex-end;padding:12px;font-size:.72rem;letter-spacing:.12em;color:#ffffffcc;text-transform:uppercase;background-size:cover;background-position:center;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .ph img,.gal button:hover .ph img{transform:scale(1.04)}
+.ph span{position:relative;z-index:2;background:#0A0A0Aaa;padding:3px 8px;border-radius:2px}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card .body p{color:var(--mute);font-size:.94rem;flex:1}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:36px 0 0;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.tab{flex:none;min-height:48px;padding:0 20px;background:none;border:0;border-bottom:2px solid transparent;color:var(--mute);font:600 .85rem Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.tab[aria-selected=true]{color:#fff;border-color:var(--red)}
+.panel{margin-top:30px}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.opts span{border:1px solid var(--line);padding:5px 12px;font-size:.84rem;color:#ddd}
+.note{margin-top:22px;border-left:2px solid var(--gold);padding:8px 14px;color:var(--mute);font-size:.85rem;background:#C7A76C0f}
+.sel{color:var(--red);font-weight:600;font-size:.78rem}
+.split{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.big{font-family:"Cormorant Garamond",serif;font-size:clamp(5rem,14vw,9rem);color:var(--gold);line-height:.9}
+.list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.list li{padding:12px 0;border-bottom:1px solid var(--line);color:#e5e5e5}
+.list li strong{color:var(--gold)}
+.clients{display:grid;gap:1px;background:var(--line);grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:20px;border:1px solid var(--line)}
+.clients div{background:var(--bg);padding:26px 14px;text-align:center;font-family:"Cormorant Garamond",serif;font-size:1.25rem;letter-spacing:.06em;display:flex;align-items:center;justify-content:center;min-height:92px}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-top:36px}
+.gal button{padding:0;border:1px solid var(--line);background:none;cursor:pointer;color:inherit;text-align:left}
+.gal button:hover{border-color:#fff}
+.box{border:1px dashed #ffffff44;padding:26px;margin-top:26px;color:var(--mute)}
+dialog{border:1px solid var(--line);background:#0A0A0A;color:#fff;max-width:min(920px,94vw);width:100%;padding:20px}
+dialog::backdrop{background:#000d}
+form{display:grid;gap:18px;margin-top:30px}
+fieldset{border:1px solid var(--line);padding:20px;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+legend{padding:0 8px;color:var(--gold);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}
+.f{display:flex;flex-direction:column;gap:6px}.f.full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:500}
+input,select,textarea{background:#0A0A0Acc;border:1px solid #ffffff40;color:#fff;min-height:48px;padding:10px 12px;font:inherit;border-radius:2px;width:100%}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--red)}
+.err{color:#ff6b81;font-size:.8rem;min-height:0}.err:not(:empty)::before{content:"⚠ "}
+.status{padding:16px;border:1px solid var(--gold);background:#C7A76C14}.status.bad{border-color:var(--red);background:#D9042914}
+.contact{display:flex;flex-wrap:wrap;gap:24px;margin-top:24px;color:var(--mute);font-size:1.05rem}
+.contact a{color:#fff;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;min-width:56px;height:56px;border-radius:28px;background:#25D366;color:#04210f;display:flex;align-items:center;justify-content:center;padding:0 20px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px #0008}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem}
+footer .row{justify-content:space-between}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap nav">
+<a class="logo" href="#top" aria-label="Magic Trebol Productions, inicio">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 12c-2.5-3.5-6-3.5-6 0s3.5 3.5 6 0z"/>
+    <path d="M12 12c2.5-3.5 6-3.5 6 0s-3.5 3.5-6 0z"/>
+    <path d="M12 12c-3.5-2.5-3.5-6 0-6s3.5 3.5 0 6z"/>
+    <path d="M12 12c0 4.5-1.2 7.5-3.5 9.5"/>
+  </svg>
+  <span>MAGIC <b>TREBOL</b> PRODUCTIONS</span>
+</a>
+
+<nav aria-label="Principal"><button class="burger" id="bg" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">Menú</button>
+<ul id="menu"><li><a href="#espectaculos">Espectáculos</a></li><li><a href="#contratacion">Contratación</a></li><li><a href="#sobre">Sobre nosotros</a></li><li><a href="#galeria">Galería</a></li><li><a class="btn red" href="#contacto">Pedir presupuesto</a></li></ul></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div class="badge fade">50 AÑOS DE MAGIA EN ESCENA</div>
+<h1 class="fade">50 años creando momentos imposibles.</h1>
+<p class="fade">Espectáculos de magia para empresas, teatros, ayuntamientos y celebraciones privadas. Creamos experiencias que sorprenden, emocionan y permanecen en la memoria.</p>
+<section id="espectaculos"><div class="wrap">
+<div class="eyebrow">Nuestros espectáculos</div><h2>¿Qué magia quieres contratar?</h2>
+<div class="grid3" id="pillars"></div>
+</div></section>
+
+<section id="contratacion"><div class="wrap">
+<div class="eyebrow">Contratación</div><h2>Encuentra el mago para tu evento</h2>
+<p class="lead">Elige el tipo de evento, consulta los artistas disponibles y solicita presupuesto con el que prefieras.</p>
+<div class="tabs" role="tablist" aria-label="Categorías de contratación" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</div></section>
+<section id="sobre"><div class="wrap">
+<div class="eyebrow">Sobre Magic Trebol</div><h2>Trayectoria sobre los escenarios</h2>
+<div class="split" style="margin-top:40px">
+<div>
+  <div class="big">50</div>
+  <p class="lead" style="margin-top:0">años de trayectoria creando magia para grandes marcas y escenarios.</p>
+  <ul class="list">
+    <li><strong>MTM (junto a Monty):</strong> Pioneros en España en animación mágica en grandes centros comerciales como La Vaguada, Las Rosas o Parque Corredor.</li>
+    <li><strong>Gira Nacional Honor Magic:</strong> Presentación oficial del lanzamiento en 19 capitales de España.</li>
+    <li><strong>Viajes El Corte Inglés:</strong> Espectáculo y presentación de temporada de cruceros.</li>
+    <li><strong>Ferias y Presentaciones de Producto:</strong> Colaboraciones destacadas en Construmat y presentaciones corporativas para Isdin.</li>
+  </ul>
+</div>
+<div>
+  <h3>Organización y dirección de grandes eventos</h3>
+  <ul class="list">
+    <li>Festival Internacional Castelldefels Màgica</li>
+    <li>Corbera Màgica</li>
+  </ul>
+  <p class="lead">Presencia artística en: Feria de Tàrrega · Semana Grande de Bilbao · Valladolid · Segovia · Salamanca.</p>
+</div>
+</div>
+<h3 style="margin-top:64px">Marcas y clientes que han confiado en nosotros</h3>
+<div class="clients" id="clients"></div>
+<div class="box"><h3 style="color:#fff">Escuela de Magia en Barcelona</h3><p style="margin:8px 0 18px">Referente europeo en formación mágica en el Barri de Sants.</p>
+<a class="btn" href="https://escuelademagia.net" target="_blank" rel="noopener noreferrer">Descubre nuestra escuela de magia</a></div>
+</div></section>
+
+<section id="galeria"><div class="wrap">
+<div class="eyebrow">Galería audiovisual</div><h2>Así son nuestros espectáculos</h2>
+<div class="gal" id="gal"></div>
+<div class="box" id="vid-box">
+  <strong style="color:#fff">Vídeos de actuaciones</strong>
+  <p style="margin-top:4px">Selección de espectáculos, apariciones y números en directo.</p>
+  <div id="vids" style="margin-top:16px;display:grid;gap:16px"></div>
+</div>
+<div class="box" id="dossier-box" hidden>
+  <strong style="color:#fff">Dossier corporativo</strong>
+  <p style="margin:6px 0 16px">Descubre nuestras propuestas, formatos y posibilidades de contratación.</p>
+  <div id="dossier"></div>
+</div>
+</div></section>
+<section id="contacto"><div class="wrap">
+<div class="eyebrow">Contacto y presupuestos</div><h2>Cuéntanos tu evento</h2>
+<div class="contact" id="contact"></div>
+<form id="f" novalidate aria-label="Solicitud de presupuesto">
+<fieldset><legend>Contacto</legend>
+<div class="f full"><label for="name">Nombre y apellidos *</label><input id="name" autocomplete="name" aria-describedby="e-name"><div class="err" id="e-name" role="alert"></div></div>
+<div class="f"><label for="phone">Teléfono</label><input id="phone" type="tel" autocomplete="tel" aria-describedby="e-phone"><div class="err" id="e-phone" role="alert"></div></div>
+<div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="email" aria-describedby="e-email"><div class="err" id="e-email" role="alert"></div></div>
+<div class="err full" id="e-contact" role="alert"></div><p class="full" style="color:var(--mute);font-size:.8rem">Indica teléfono, email o ambos (al menos uno).</p></fieldset>
+<fieldset><legend>Contratación</legend>
+<div class="f"><label for="mago">Mago seleccionado</label><select id="mago"></select></div>
+<div class="f"><label for="type">Tipo de evento *</label><select id="type" aria-describedby="e-type"><option value="">Selecciona…</option><option>Empresa</option><option>Infantil</option><option>Ayuntamiento</option><option>Boda</option><option>Otro</option></select><div class="err" id="e-type" role="alert"></div></div>
+<div class="f"><label for="date">Fecha del evento *</label><input id="date" type="date" aria-describedby="e-date"><div class="err" id="e-date" role="alert"></div></div>
+<div class="f"><label for="time">Hora aproximada *</label><input id="time" type="time" aria-describedby="e-time"><div class="err" id="e-time" role="alert"></div></div>
+<div class="f full"><label for="venue">Lugar del evento *</label><input id="venue" list="venues" placeholder="Elige o escribe" aria-describedby="e-venue"><datalist id="venues"><option>Restaurante<option>Casa particular<option>Plaza pública<option>Teatro<option>Hotel<option>Espacio corporativo<option>Otro</datalist><div class="err" id="e-venue" role="alert"></div></div></fieldset>
+<fieldset><legend>Características del evento</legend>
+<div class="f"><label for="aud">Tipo de público *</label><select id="aud" aria-describedby="e-aud"><option value="">Selecciona…</option><option>Adulto</option><option>Infantil</option><option>Tercera edad</option><option>Familiar</option><option>Público especial</option></select><div class="err" id="e-aud" role="alert"></div></div>
+<div class="f"><label for="town">Localidad o población *</label><input id="town" autocomplete="address-level2" aria-describedby="e-town"><div class="err" id="e-town" role="alert"></div></div>
+<div class="f"><label for="n">Asistentes estimados *</label><input id="n" type="number" min="1" step="1" inputmode="numeric" aria-describedby="e-n"><div class="err" id="e-n" role="alert"></div></div>
+<div class="f full" id="sp" hidden><label for="spn">Necesidades de adaptación (opcional)</label><textarea id="spn" rows="3" placeholder="Por ejemplo: personas con discapacidad, Alzheimer, Asperger o autismo. Describe solo lo necesario para adaptar el espectáculo; no hace falta aportar diagnósticos."></textarea></div></fieldset>
+<div class="f"><label style="display:flex;gap:10px;align-items:flex-start"><input id="priv" type="checkbox" style="width:24px;min-height:24px;margin-top:2px" aria-describedby="e-priv"><span>He leído y acepto la <a href="#" id="privlink">política de privacidad</a> para el tratamiento de mis datos con el fin de recibir un presupuesto. *</span></label><div class="err" id="e-priv" role="alert"></div></div>
+<div class="row"><button class="btn red" type="submit" id="send">Solicitar presupuesto</button></div>
+<div id="result" role="status" hidden></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap row"><span>© Magic Trebol Productions</span><span><a href="#contacto">Pedir presupuesto</a> · <a href="#" id="fp">Política de privacidad</a></span></div></footer>
+<a class="wa" id="wa" href="#contacto" aria-label="Contactar por WhatsApp">WhatsApp</a>
+
+<dialog id="lb" aria-label="Imagen ampliada">
+  <div class="ph" id="lbimg" style="aspect-ratio:16/10"></div>
+  <div class="row" style="margin-top:12px;justify-content:space-between">
+    <button class="btn" id="pv" aria-label="Imagen anterior">‹ Anterior</button>
+    <button class="btn" id="cl">Cerrar</button>
+    <button class="btn" id="nx" aria-label="Imagen siguiente">Siguiente ›</button>
+  </div>
+</dialog>
+
+<dialog id="priv-modal" aria-label="Política de privacidad">
+  <h3 style="color:var(--gold);margin-bottom:12px">Política de Privacidad</h3>
+  <p style="color:#ddd;font-size:.92rem;margin-bottom:12px">De conformidad con la normativa vigente de Protección de Datos (RGPD), te informamos que los datos personales facilitados en este formulario serán tratados por <strong>Magic Trebol Productions</strong> únicamente con la finalidad de gestionar tu consulta y enviarte el presupuesto solicitado.</p>
+  <p style="color:#ddd;font-size:.92rem;margin-bottom:20px">Tus datos no se cederán a terceros salvo obligación legal. Puedes ejercer tus derechos de acceso, rectificación o supresión escribiendo a <strong>magosdebarcelona@gmail.com</strong>.</p>
+  <button class="btn red" id="cl-priv">Entendido</button>
+</dialog>
+<script>
+/* ===== CONFIGURACIÓN EDITABLE ===== */
+const CONFIG={
+  phone1:"93 298 95 72",
+  phone2:"696 428 407",
+  email:"magosdebarcelona@gmail.com",
+  whatsapp:"34696428407",
+  address:"",
+  dossierUrl:"",
+  endpoint:"https://formsubmit.co",
+  videos:[
+    {type:"playlist", src:"PL4F6F47804D21D27F"}
+  ],
+  clients:[
+    "Viajes El Corte Inglés",
+    "Honor",
+    "Isdin",
+    "Construmat",
+    "Walt Disney",
+    "SEAT",
+    "Honda",
+    "Suzuki",
+    "Volvo",
+    "Matutano",
+    "La Caixa",
+    "Mapfre",
+    "Casa Batlló",
+    "La Vaguada"
+  ],
+  school:"https://escuelademagia.net"
+};
+
+/* ===== LISTA DE MAGOS ===== */
+const ARTISTS=[
+  {id:"mago1",name:"Magic Trebol",spec:"Grandes Ilusiones y Dirección Artística",desc:"50 años de experiencia en escena creando espectáculos impactantes para teatros, eventos corporativos y grandes audiencias.",photo:"img/TEMPSDESOMNISLETRAS.jpg",hue:350},
+  {id:"mago2",name:"Artista 2 (Por definir)",spec:"Magia de Cerca y Cartomagia",desc:"Ilusionismo a pocos centímetros de los espectadores, ideal para cócteles de empresa, bodas y cenas privadas.",photo:"",hue:20},
+  {id:"mago3",name:"Artista 3 (Por definir)",spec:"Magia Familiar e Infantil",desc:"Espectáculos participativos llenos de humor y asombro diseñados para colegios, fiestas mayores y celebraciones.",photo:"",hue:40},
+  {id:"mago4",name:"Artista 4 (Por definir)",spec:"Mentalismo y Magia Corporativa",desc:"Experiencias psicológicas y presentaciones de producto personalizadas para convenciones y equipos de ventas.",photo:"",hue:330}
+];
+
+const CATS=[
+ {id:"empresas",label:"Empresas",type:"Empresa",availability:null,desc:"Magia para eventos corporativos.",opts:["Cenas de empresa","Magia de cerca","Presentaciones de productos","Talleres de Team Building","Actividades para equipos de ventas","Ferias y convenciones","Eventos corporativos"]},
+ {id:"infantil",label:"Infantil",type:"Infantil",availability:null,desc:"Magia para los más pequeños.",opts:["Comuniones","Fiestas privadas","Colegios","Bautizos","Cumpleaños","Talleres de magia"]},
+ {id:"ayuntamientos",label:"Ayuntamientos",type:"Ayuntamiento",availability:null,desc:"Programación para instituciones y festivales.",opts:["Fiestas mayores","Festivales de magia","Espectáculos unipersonales","Programaciones para grupos de edad específicos","Espectáculos para todos los públicos","Galas internacionales"]},
+ {id:"bodas",label:"Bodas mágicas",type:"Boda",availability:null,desc:"Sorpresas para el día más especial.",opts:["Magia durante el cóctel","Magia durante el banquete","Sorpresas mágicas para los novios","Maestro de ceremonias mágico"]},
+ {id:"otras",label:"Otras actividades",type:"Otro",availability:null,desc:"Formación y propuestas a medida.",opts:["Talleres de magia","Actividades de formación","Otras propuestas personalizadas"]}
+];
+
+const PILLARS=[
+ {t:"Grandes espectáculos",d:"Grandes producciones mágicas para teatros, festivales, fiestas mayores y eventos multitudinarios.",c:"ayuntamientos",h:350,img:"img/TEMPSDESOMNISLETRAS.jpg"},
+ {t:"Magia para empresas",d:"Experiencias mágicas para eventos corporativos, convenciones, presentaciones de productos y celebraciones de empresa.",c:"empresas",h:40,img:"img/EMPRESAS1.jpg"},
+ {t:"Magia de cerca",d:"Magia sorprendente a pocos centímetros del público, ideal para cócteles, bodas, cenas y celebraciones privadas.",c:"bodas",h:15,img:""}
+];
+
+const GALLERY=[
+  {t:"Temps de Somnis",img:"img/TEMPSDESOMNISLETRAS.jpg",h:350},
+  {t:"Eventos Corporativos",img:"img/EMPRESAS1.jpg",h:40},
+  {t:"Gran Formato",img:"",h:20},
+  {t:"Magia de Cerca",img:"",h:10},
+  {t:"Espectáculo Familiar",img:"",h:45},
+  {t:"Gala Internacional",img:"",h:330}
+];
+/* ===== ESTADO Y MOTOR ===== */
+const S={cat:"empresas",artist:""};
+const $=s=>document.querySelector(s);
+const bg=h=>`background:radial-gradient(ellipse 70% 60% at 50% 0%,hsl(${h} 70% 30% / .7),transparent 70%),linear-gradient(160deg,#1A1A1A,#0A0A0A)`;
+const go=id=>document.getElementById(id).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+
+addEventListener("scroll",()=>$("#hd").classList.toggle("on",scrollY>30),{passive:true});
+$("#bg").onclick=e=>{const o=$("#menu").classList.toggle("open");e.target.setAttribute("aria-expanded",o)};
+$("#menu").onclick=e=>{if(e.target.tagName==="A"){$("#menu").classList.remove("open");$("#bg").setAttribute("aria-expanded","false")}};
+
+const pm=$("#priv-modal");
+document.querySelectorAll("#privlink,#fp").forEach(a=>a.onclick=e=>{e.preventDefault();pm.showModal()});
+$("#cl-priv").onclick=()=>pm.close();
+pm.addEventListener("click",e=>{if(e.target===pm)pm.close()});
+
+$("#pillars").innerHTML=PILLARS.map(p=>`<article class="card"><div class="ph" style="${bg(p.h)}">${p.img?`<img src="${p.img}" alt="${p.t}" loading="lazy">`:""}</div><div class="body"><h3>${p.t}</h3><p>${p.d}</p><button class="btn" data-pc="${p.c}">Descubrir opciones</button></div></article>`).join("");
+$("#pillars").onclick=e=>{const c=e.target.dataset.pc;if(c){setCat(c);go("contratacion")}};
+
+$("#tabs").innerHTML=CATS.map(c=>`<button class="tab" role="tab" id="t-${c.id}" data-c="${c.id}">${c.label}</button>`).join("");
+$("#tabs").onclick=e=>{if(e.target.dataset.c)setCat(e.target.dataset.c)};
+$("#tabs").onkeydown=e=>{const i=CATS.findIndex(c=>c.id===S.cat);if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=CATS[(i+(e.key==="ArrowRight"?1:CATS.length-1))%CATS.length];setCat(n.id);$("#t-"+n.id).focus()}};
+
+function setCat(id){
+ S.cat=id;const c=CATS.find(x=>x.id===id);
+ document.querySelectorAll(".tab").forEach(t=>{const on=t.dataset.c===id;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1});
+ const list=c.availability?ARTISTS.filter(a=>c.availability.includes(a.id)):ARTISTS;
+ const gone=S.artist&&!list.some(a=>a.id===S.artist);
+ $("#panel").innerHTML=`<p class="lead" style="margin:0">${c.desc} Opciones de contratación:</p><div class="opts">${c.opts.map(o=>`<span>${o}</span>`).join("")}</div>
+ ${gone?`<div class="note">El mago seleccionado no está disponible en esta categoría. Se mantiene en el formulario; puedes cambiarlo o elegir «Sin preferencia».</div>`:""}
+ ${id==="otras"?`<p style="margin-top:20px"><a class="btn" href="${CONFIG.school}" target="_blank" rel="noopener noreferrer">Escuela de Magia · escuelademagia.net</a></p>`:""}
+ <div class="grid3">${list.map(a=>`<article class="card"><div class="ph" style="${bg(a.hue)}">${a.photo?`<img src="${a.photo}" alt="${a.name}" loading="lazy">`:""}<span>${a.name}</span></div><div class="body"><h3>${a.name}</h3><div class="sel" ${S.artist===a.id?"":"hidden"}>✓ Seleccionado para tu presupuesto</div><p><strong style="color:#fff">${a.spec}</strong><br>${a.desc}</p><button class="btn red" data-a="${a.id}">Pedir presupuesto con este mago</button></div></article>`).join("")}</div>`;
+ const ty=$("#type");if(!ty.dataset.touched)ty.value=c.type;
+}
+$("#panel").onclick=e=>{const a=e.target.dataset.a;if(a){pick(a);go("contacto");setTimeout(()=>$("#name").focus({preventScroll:true}),600)}};
+function pick(id){S.artist=id;$("#mago").value=id;setCat(S.cat)}
+
+$("#mago").innerHTML=`<option value="">Sin preferencia</option>`+ARTISTS.map(a=>`<option value="${a.id}">${a.name}</option>`).join("");
+$("#mago").onchange=e=>{S.artist=e.target.value;setCat(S.cat)};
+$("#type").onchange=e=>e.target.dataset.touched=1;
+$("#aud").onchange=e=>$("#sp").hidden=e.target.value!=="Público especial";
+
+$("#clients").innerHTML=CONFIG.clients.map(c=>typeof c==="string"?`<div>${c}</div>`:`<div><img src="${c.logo}" alt="${c.name}" loading="lazy" style="max-height:46px;max-width:100%"></div>`).join("");
+
+const contactItems=[];
+if(CONFIG.phone1)contactItems.push(`<span>Teléfono: <a href="tel:${CONFIG.phone1.replace(/\s/g,"")}">${CONFIG.phone1}</a></span>`);
+if(CONFIG.phone2)contactItems.push(`<span>Móvil: <a href="tel:${CONFIG.phone2.replace(/\s/g,"")}">${CONFIG.phone2}</a></span>`);
+if(CONFIG.email)contactItems.push(`<span>Email: <a href="mailto:${CONFIG.email}">${CONFIG.email}</a></span>`);
+if(CONFIG.whatsapp)contactItems.push(`<span>WhatsApp: <a href="https://wa.me{CONFIG.whatsapp}" target="_blank" rel="noopener noreferrer">Escríbenos ahora</a></span>`);
+$("#contact").innerHTML=contactItems.join("");
+
+if(CONFIG.whatsapp){const w=$("#wa");w.href="https://wa.me"+CONFIG.whatsapp;w.target="_blank";w.rel="noopener noreferrer"}
+if(CONFIG.dossierUrl){$("#dossier-box").hidden=false;$("#dossier").innerHTML=`<a class="btn red" href="${CONFIG.dossierUrl}" download>Descargar dossier PDF</a>`}
+
+$("#vids").innerHTML=CONFIG.videos.map(v=>{
+  if(v.type==="playlist")return `<iframe loading="lazy" title="Vídeos de Magic Trebol" style="width:100%;aspect-ratio:16/9;border:0" src="https://youtube.com{v.src}" allowfullscreen></iframe>`;
+  return `<iframe loading="lazy" title="Vídeo de actuación" style="width:100%;aspect-ratio:16/9;border:0" src="https://youtube.com{v.src}" allowfullscreen></iframe>`;
+}).join("");
+
+let gi=0;const lb=$("#lb");
+$("#gal").innerHTML=GALLERY.map((g,i)=>`<button data-i="${i}" aria-label="Ampliar: ${g.t}"><div class="ph" style="${bg(g.h)};${i%3==0?"aspect-ratio:3/4":""}">${g.img?`<img src="${g.img}" alt="${g.t}" loading="lazy">`:""}<span>${g.t}</span></div></button>`).join("");
+const show=i=>{
+  gi=(i+GALLERY.length)%GALLERY.length;
+  const g=GALLERY[gi];
+  $("#lbimg").setAttribute("style",bg(g.h)+";aspect-ratio:16/10");
+  $("#lbimg").innerHTML=`${g.img?`<img src="${g.img}" alt="${g.t}" style="object-fit:contain;background:#000">`:""}<span>${g.t}</span>`;
+};
+$("#gal").onclick=e=>{const b=e.target.closest("button");if(b){show(+b.dataset.i);lb.showModal()}};
+$("#pv").onclick=()=>show(gi-1);$("#nx").onclick=()=>show(gi+1);$("#cl").onclick=()=>lb.close();
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(gi-1);if(e.key==="ArrowRight")show(gi+1)});
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+
+const V={name:v=>v.trim().length>=3||"Escribe tu nombre y apellidos.",
+ phone:v=>!v.trim()||/^\+?[\d\s().-]{9,16}$/.test(v.trim())||"Teléfono no válido.",
+ email:v=>!v.trim()||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())||"Email no válido.",
+ type:v=>!!v||"Selecciona el tipo de evento.",
+ date:v=>{if(!v)return"Indica la fecha.";const d=new Date(v+"T00:00");return(!isNaN(d)&&d>=new Date(new Date().toDateString()))||"La fecha debe ser válida y no pasada."},
+ time:v=>!!v||"Indica una hora aproximada.",venue:v=>!!v.trim()||"Indica el lugar del evento.",aud:v=>!!v||"Selecciona el tipo de público.",
+ town:v=>!!v.trim()||"Indica la localidad.",n:v=>(Number.isInteger(+v)&&+v>0&&v!=="")||"Introduce un número entero positivo."};
+function check(){let ok=true,first=null;
+ for(const k in V){const el=$("#"+k),r=V[k](el.value);const bad=r!==true;el.setAttribute("aria-invalid",bad);$("#e-"+k).textContent=bad?r:"";if(bad){ok=false;first=first||el}}
+ const nc=!$("#phone").value.trim()&&!$("#email").value.trim();$("#e-contact").textContent=nc?"Indica al menos un teléfono o un email.":"";if(nc){ok=false;first=first||$("#phone")}
+ const p=$("#priv").checked;$("#e-priv").textContent=p?"":"Debes aceptar la política de privacidad.";if(!p){ok=false;first=first||$("#priv")}
+ if(first)first.focus();return ok}
+const res=(m,bad)=>{const r=$("#result");r.hidden=false;r.className="status"+(bad?" bad":"");r.innerHTML=m};
+
+$("#f").onsubmit=async e=>{
+  e.preventDefault();
+  if(!check())return;
+  const d={
+    _subject:"Nueva solicitud de presupuesto - Magic Trebol Web",
+    Nombre:$("#name").value,
+    Telefono:$("#phone").value||"No indicado",
+    Email:$("#email").value||"No indicado",
+    Mago:$("#mago").selectedOptions.text,
+    Tipo_de_Evento:$("#type").value,
+    Fecha:$("#date").value,
+    Hora:$("#time").value,
+    Lugar:$("#venue").value,
+    Publico:$("#aud").value,
+    Adaptacion:$("#spn").value||"Ninguna",
+    Localidad:$("#town").value,
+    Asistentes:$("#n").value
+  };
+  const b=$("#send");b.disabled=true;
+  try{
+    const r=await fetch(CONFIG.endpoint,{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify(d)
+    });
+    if(!r.ok)throw 0;
+    res("<strong>¡Solicitud enviada!</strong> Gracias por contactar con Magic Trebol. Nos pondremos en contacto contigo lo antes posible.");
+    $("#f").reset();S.artist="";setCat(S.cat);
+  }catch{
+    res("No se ha podido enviar la solicitud en este momento. Puedes escribirnos directamente por WhatsApp o llamarnos al 696 428 407.",1);
+  }
+  b.disabled=false;
+};
+
+document.querySelectorAll("#f input,#f select").forEach(el=>el.addEventListener("input",()=>{const k=el.id;if(V[k]&&$("#e-"+k).textContent){const r=V[k](el.value);$("#e-"+k).textContent=r===true?"":r;el.setAttribute("aria-invalid",r!==true)}}));
+setCat("empresas");
+</script>
+</body>
+</html>
+
